@@ -470,7 +470,7 @@ console.log('%cLooking to hire? Let\'s talk!', 'color: #00D9FF; font-size: 16px;
     // =====================================
 
     // Local development:
-    const API_URL = "https://harshchandak.vercel.app/";
+    const API_URL = "https://htc-portfolio-six.vercel.app/";
 
     // After Render deployment, replace with:
     // const API_URL = "https://YOUR-BACKEND.onrender.com/chat";
