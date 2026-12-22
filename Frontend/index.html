@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harsh Chandak - Data Analyst Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo"><img src="Harsh Chandak.png" alt=""></div>
+            <div class="nav-menu">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#experience" class="nav-link">Experience</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#education" class="nav-link">Education</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+            <div class="nav-burger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    <span class="gradient-text">HARSH CHANDAK</span>
+                </h1>
+                <div class="hero-badge">Quality Assurance Engineer and Aspiring AI Engineer</div>
+                <p class="hero-tagline">Engineering flawless digital quality while architecting the intelligent systems of tomorrow.</p>
+                <!-- <p class="hero-subtitle">Driving business growth through data-driven insights, advanced analytics, and powerful visualizations</p> -->
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn-secondary">View Projects</a>
+                    <a href="#" class="btn-secondary" id="downloadResume">Download Resume</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="data-orb"></div>
+                <div class="data-ring ring-1"></div>
+                <div class="data-ring ring-2"></div>
+                <div class="data-ring ring-3"></div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">01</span>
+                <h2 class="section-title">About Me</h2>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <p class="about-intro">
+                        Driven by the desire to build highly reliable, next-generation technology, I combine my analytical experience with a passion for artificial intelligence. My current work centers on ensuring software applications are backed by clean data and flawless functional quality. 
+                    </p>
+                    <p class="about-description">
+                        By expanding my technical skillset into neural networks, algorithmic optimization, and automated machine learning, I am positioned to transition from analyzing data to actively architecting the smart, autonomous systems of tomorrow.
+                    </p>
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <div class="stat-number">5+</div>
+                            <div class="stat-label">Projects Completed</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">5+</div>
+                            <div class="stat-label">Tools Mastered</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">100%</div>
+                            <div class="stat-label">Dedication</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">02</span>
+                <h2 class="section-title">Technical Arsenal</h2>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <div class="skill-icon"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxZW0iIGhlaWdodD0iMWVtIiB2aWV3Qm94PSIwIDAgMjQgMjQiIGZpbGw9IiMxZjI5MzciPjx0aXRsZSBmaWxsPSIjMWYyOTM3Ij5weXRob248L3RpdGxlPjxnIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2U4ZDNhMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2Utd2lkdGg9IjEuNzUiPjxwYXRoIGQ9Ik02LjgyIDYuMzggTDYuODIgNS4zIFE2LjgyIDIuMDYgOS45NSAyLjA2IEwxMy45NCAyLjA2IFExNy4xOCAyLjA2IDE3LjE4IDUuMyBMMTcuMTggNi4zOCBRMTcuMTggNy4wMyAxNy44MyA3LjAzIEwxOC40OCA3LjAzIFEyMS45NCA3LjAzIDIxLjk0IDEwLjcgTDIxLjk0IDEzLjQgUTIxLjk0IDE2Ljk3IDE4LjQ4IDE2Ljk3IEwxNy44MyAxNi45NyBRMTcuMTggMTYuOTcgMTcuMTggMTcuNjIgTDE3LjE4IDE4LjcgUTE3LjE4IDIxLjk0IDE0LjA1IDIxLjk0IEwxMC4wNiAyMS45NCBRNi44MiAyMS45NCA2LjgyIDE4LjcgTDYuODIgMTcuNjIgUTYuODIgMTYuOTcgNi4xNyAxNi45NyBMNS41MiAxNi45NyBRMi4wNiAxNi45NyAyLjA2IDEzLjQgTDIuMDYgMTAuNiBRMi4wNiA3LjAzIDUuNTIgNy4wMyBMNi4xNyA3LjAzIFE2LjgyIDcuMDMgNi44MiA2LjM4IFoiLz48cGF0aCBkPSJNMTcuMTggNy4wMyBMMTcuMTggOC40NCBRMTcuMTggMTIgMTMuNTcgMTIgTDEwLjQ5IDEyIFE2LjgyIDEyIDYuODIgMTUuNTYgTDYuODIgMTYuOTciLz48cGF0aCBkPSJNNi44MiA3LjAzIEwgOC4zOCA3LjAzIE0xNy4xOCAxNi45NyBMIDE1LjYyIDE2Ljk3IE0xMi4xNiA1Ljk1IEwgMTIuMTcgNS45NSBNMTEuODQgMTguMDUgTCAxMS44NSAxOC4wNSIvPjwvZz48L3N2Zz4=" alt="python" width="24" height="24" /></div>
+                    <h3 class="skill-name">Python</h3>
+                    <p class="skill-desc">Data manipulation, analysis, and automation</p>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 80%;"></div>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxZW0iIGhlaWdodD0iMWVtIiB2aWV3Qm94PSIwIDAgMjQgMjQiPjx0aXRsZT5zcWw8L3RpdGxlPjxwYXRoIGZpbGw9IiNlOGQzYTMiIGZpbGwtcnVsZT0iZXZlbm9kZCIgZD0iTTEyIDJDNy4zMDUgMiAzLjUgMy40MSAzLjUgNS4xNnYzLjE2YzAgMS43NDUgMy44MDUgMy4xNiA4LjUgMy4xNnM4LjUtMS40MSA4LjUtMy4xNlY1LjE2QzIwLjUgMy40MTUgMTYuNjk1IDIgMTIgMm0wIDUuMjY1Yy00LjgzNSAwLTcuNDQtMS40OTUtNy40NC0yLjEwNVM3LjE2NSAzLjA1NSAxMiAzLjA1NXM3LjQ0IDEuNDk1IDcuNDQgMi4xMDVTMTYuODM1IDcuMjY1IDEyIDcuMjY1TTMuNSAxNS42MXYzLjIzQzMuNSAyMC41ODUgNy4zMDUgMjIgMTIgMjJzOC41LTEuNDEgOC41LTMuMTZ2LTMuMjNjLTEuNjggMS40My01LjEgMi4xOC04LjUgMi4xOHMtNi44Mi0uNzQ1LTguNS0yLjE4bTAtMi4wMzV2LTMuMjNjMS42OCAxLjQzNSA1LjEgMi4xOCA4LjUgMi4xOHM2LjgyLS43NSA4LjUtMi4xOHYzLjIzYzAgMS43NS0zLjgwNSAzLjE2LTguNSAzLjE2cy04LjUtMS40MTUtOC41LTMuMTYiIGNsaXAtcnVsZT0iZXZlbm9kZCIvPjwvc3ZnPg==" alt="sql" width="24" height="24" /></div>
+                    <h3 class="skill-name">SQL</h3>
+                    <p class="skill-desc">Database querying and management</p>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 80%;"></div>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxZW0iIGhlaWdodD0iMWVtIiB2aWV3Qm94PSIwIDAgMTI4IDEyOCI+PHRpdGxlPnBvd2VyYmk8L3RpdGxlPjxkZWZzPjxsaW5lYXJHcmFkaWVudCBpZD0iU1ZHdFVDYUNlVEoiIHgxPSI2Mi4yMjQiIHgyPSIxMTguNDg2IiB5MT0iMCIgeTI9IjExOS4yNTgiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj48c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiNlNmFkMTAiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNjODdlMGUiLz48L2xpbmVhckdyYWRpZW50PjxsaW5lYXJHcmFkaWVudCBpZD0iU1ZHSjFqb2xlb0QiIHgxPSI0Mi42NjYiIHgyPSI4OS45ODEiIHkxPSIzMiIgeTI9IjEyMy43NjYiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj48c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiNmNmQ3NTEiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNlNmFkMTAiLz48L2xpbmVhckdyYWRpZW50PjxsaW5lYXJHcmFkaWVudCBpZD0iU1ZHR3BwTk9kcHoiIHgxPSIxNS45OTciIHgyPSI0Mi4xNDQiIHkxPSI2NCIgeTI9IjEyNS45NjgiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj48c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiNmOWU1ODkiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNmNmQ3NTEiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cGF0aCBmaWxsPSIjZThkM2EzIiBkPSJNMTEyIDUuMzM0djExNy4zMjhhNS4zMzUgNS4zMzUgMCAwIDEtNS4zMzQgNS4zMzVINjkuMzM0VjUuMzM0QTUuMzM0IDUuMzM0IDAgMCAxIDc0LjY2NiAwaDMyQTUuMzM1IDUuMzM1IDAgMCAxIDExMiA1LjMzNCIvPjxwYXRoIGZpbGw9InVybCgjU1ZHSjFqb2xlb0QpIiBkPSJNODAgMzJhNS4zMzcgNS4zMzcgMCAwIDEgNS4zMzQgNS4zMzR2OTAuNjYzSDQyLjY3VjM3LjMzQTUuMzMgNS4zMyAwIDAgMSA0OCAzMnoiLz48cGF0aCBmaWxsPSJ1cmwoI1NWR0dwcE5PZHB6KSIgZD0iTTUzLjMzNCA2NGE1LjMzNCA1LjMzNCAwIDAgMSA1LjMzNSA1LjMzMXY1OC42NjZIMjEuMzM0QTUuMzM1IDUuMzM1IDAgMCAxIDE2IDEyMi42NjJ2LTUzLjMzQTUuMzM0IDUuMzM0IDAgMCAxIDIxLjMzNCA2NHoiLz48L3N2Zz4=" alt="powerbi" width="24" height="24" /></div>
+                    <h3 class="skill-name">Power BI</h3>
+                    <p class="skill-desc">Interactive dashboards and reporting</p>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 70%;"></div>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxZW0iIGhlaWdodD0iMWVtIiB2aWV3Qm94PSIwIDAgMTI4IDEyOCI+PHRpdGxlPnBhbmRhczwvdGl0bGU+PHBhdGggZmlsbD0iI2U4ZDNhMyIgZD0iTTQ2LjIzNiA3LjU2N2gxMy45OXYyOS4wNDdoLTEzLjk5Wm0wIDU5LjY2OGgxMy45OVY5Ni4yOGgtMTMuOTlaIi8+PHBhdGggZmlsbD0iI2ZmY2EwMCIgZD0iTTQ2LjIzNiA0NS4wOTJoMTMuOTl2MTMuNzA1aC0xMy45OVoiLz48cGF0aCBmaWxsPSIjZThkM2EzIiBkPSJNMjMuNzYzIDMxLjQ0NmgxMy45ODlWMTI4aC0xMy45OVpNNjguMjQ1IDkxLjJoMTMuOTl2MjkuMDQ2aC0xMy45OVptMC01OS43MmgxMy45OXYyOS4wNDdoLTEzLjk5WiIvPjxwYXRoIGZpbGw9IiNmNWYzZjQiIGQ9Ik02OC4yNDUgNjkuMDExaDEzLjk5djEzLjcwNWgtMTMuOTlaIi8+PHBhdGggZmlsbD0iI2U4ZDNhMyIgZD0iTTkwLjI0OCAwaDEzLjk5djk2LjU1NGgtMTMuOTlaIi8+PC9zdmc+" alt="pandas" width="24" height="24" /></div>
+                    <h3 class="skill-name">Pandas & NumPy</h3>
+                    <p class="skill-desc">Data wrangling and numerical computing</p>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 87%;"></div>
+                    </div>
+                </div><div class="skill-card">
+                    <div class="skill-icon"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxZW0iIGhlaWdodD0iMWVtIiB2aWV3Qm94PSIwIDAgMjQgMjQiPjx0aXRsZT5wcm9tcHQ8L3RpdGxlPjxwYXRoIGZpbGw9Im5vbmUiIHN0cm9rZT0iI0U4RDNBMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2Utd2lkdGg9IjIiIGQ9Im01IDdsNSA1bC01IDVtOCAwaDYiLz48L3N2Zz4=" alt="prompt" width="24" height="24" /></div>
+                    <h3 class="skill-name">Prompt Engineering</h3>
+                    <p class="skill-desc">Translating complex human intent into highly precise and optimal machine outputs.</p>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 87%;"></div>
+                    </div>
+                </div><div class="skill-card">
+                    <div class="skill-icon"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxZW0iIGhlaWdodD0iMWVtIiB2aWV3Qm94PSIwIDAgMjQgMjQiPjx0aXRsZT5yYWctZmxvdy1zaGFycDwvdGl0bGU+PHBhdGggZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZThkM2EzIiBzdHJva2UtbGluZWNhcD0ic3F1YXJlIiBzdHJva2UtbWl0ZXJsaW1pdD0iMiIgc3Ryb2tlLXdpZHRoPSIxLjUiIGQ9Ik0yLjc1IDIuNzVoOXYxMWgtOXptMi43NSAzLjVIOW0tMy41IDMuNUg5TTEzLjUgN2gzdjMuNU0xNSA5LjI1bDEuNSAxLjVsMS41LTEuNW0tMS41IDMuMjVxLjUxIDMuNzQgNC4yNSA0LjI1cS0zLjc0LjUxLTQuMjUgNC4yNXEtLjUxLTMuNzQtNC4yNS00LjI1cTMuNzQtLjUxIDQuMjUtNC4yNVoiLz48L3N2Zz4=" alt="rag-flow-sharp" width="24" height="24" /></div>
+                    <h3 class="skill-name">RAG</h3>
+                    <p class="skill-desc">Fusing generative language models with external knowledge to deliver verified, fact-grounded intelligence</p>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 87%;"></div>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxZW0iIGhlaWdodD0iMWVtIiB2aWV3Qm94PSIwIDAgNDggNDgiPjx0aXRsZT5leGNlbDwvdGl0bGU+PGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZThkM2EzIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS13aWR0aD0iNCI+PHBhdGggc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgZD0iTTggMTVWNmEyIDIgMCAwIDEgMi0yaDI4YTIgMiAwIDAgMSAyIDJ2MzZhMiAyIDAgMCAxLTIgMkgxMGEyIDIgMCAwIDEtMi0ydi05Ii8+PHBhdGggZD0iTTMxIDE1aDNtLTYgOGg2bS02IDhoNiIvPjxwYXRoIHN0cm9rZS1saW5lam9pbj0icm91bmQiIGQ9Ik00IDE1aDE4djE4SDR6bTYgNmw2IDZtMC02bC02IDYiLz48L2c+PC9zdmc+" alt="excel" width="24" height="24" /></div>
+                    <h3 class="skill-name">Excel</h3>
+                    <p class="skill-desc">Advanced formulas, pivot tables, VBA</p>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 60%;"></div>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxZW0iIGhlaWdodD0iMWVtIiB2aWV3Qm94PSIwIDAgMjQgMjQiPjx0aXRsZT5zdGF0aXN0aWNzPC90aXRsZT48cGF0aCBmaWxsPSIjZThkM2EzIiBkPSJNMjEuOTIgNi42MmExIDEgMCAwIDAtLjU0LS41NEExIDEgMCAwIDAgMjEgNmgtNWExIDEgMCAwIDAgMCAyaDIuNTlMMTMgMTMuNTlsLTMuMjktMy4zYTEgMSAwIDAgMC0xLjQyIDBsLTYgNmExIDEgMCAwIDAgMCAxLjQyYTEgMSAwIDAgMCAxLjQyIDBMOSAxMi40MWwzLjI5IDMuM2ExIDEgMCAwIDAgMS40MiAwTDIwIDkuNDFWMTJhMSAxIDAgMCAwIDIgMFY3YTEgMSAwIDAgMC0uMDgtLjM4Ii8+PC9zdmc+" alt="statistics" width="24" height="24" /></div>
+                    <h3 class="skill-name">Statistics</h3>
+                    <p class="skill-desc">Statistical modeling and hypothesis testing</p>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 60%;"></div>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="experience-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">03</span>
+                <h2 class="section-title">Professional Experience</h2>
+            </div>
+
+            <div class="experience-timeline">
+                <div class="experience-item">
+                    <div class="experience-date">
+                        <span class="date-start">Feb 2026</span>
+                        <span class="date-separator">—</span>
+                        <span class="date-end">Present</span>
+                        <div class="experience-duration" id="experienceDuration">Calculating...</div>
+                    </div>
+                    <div class="experience-content">
+                        <h3 class="experience-title">Quality Assurance Engineer</h3>
+                        <h4 class="experience-company">Cognizant Technology Solutions</h4>
+                        <ul class="experience-responsibilities">
+                            <li>Adapt test scripts and validation processes dynamically to accommodate business requirements.</li>
+                            <li>Execute end-to-end functional validation of financial planning models, business rules, and data integrations across Oracle EPM modules to guarantee absolute financial reporting integrity.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="experience-timeline">
+                <div class="experience-item">
+                    <div class="experience-date">
+                        <span class="date-start">Jan 2024</span>
+                        <span class="date-separator">—</span>
+                        <span class="date-end">Feb 2026</span>
+                        <div class="experience-duration" id="experienceDuration">2 years 1 month</div>
+                    </div>
+                    <div class="experience-content">
+                        <h3 class="experience-title">Medical Sales Analyst</h3>
+                        <h4 class="experience-company">Orikam Healthcare</h4>
+                        <ul class="experience-responsibilities">
+                            <li>Prepared daily sales and stock reports to track performance, inventory movement, and market demand.</li>
+                            <li>Analyzed doctor prescribing behavior and sales trends to identify growth opportunities.</li>
+                            <li>Forecasted future sales patterns using historical data to support planning and decision-making.</li>
+                            <li>Provided data-driven insights that helped optimize strategy and contribute to company growth.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="experience-timeline">
+                <div class="experience-item">
+                    <div class="experience-date">
+                        <span class="date-start">Feb 2023</span>
+                        <span class="date-separator">—</span>
+                        <span class="date-end">Nov 2023</span>
+                        <div class="experience-duration" id="experienceDuration">6 months</div>
+                    </div>
+                    <div class="experience-content">
+                        <h3 class="experience-title">ADCA Course Trainer</h3>
+                        <h4 class="experience-company">Udhayretech Systems</h4>
+                        <ul class="experience-responsibilities">
+                            <li>Trained students in Python, Java, C++, Web Development, and MS Office tools as part of the Advanced Diploma in Computer Application (ADCA) program.</li>
+                            <li>Delivered hands-on sessions focused on practical coding, problem-solving, and real-world applications.</li>
+                            <li>Mentored students while continuously learning and upgrading my own technical skills alongside teaching.</li>
+                            <li>Simplified complex programming concepts to help students build strong technical foundations and confidence.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">04</span>
+                <h2 class="section-title">Featured Projects</h2>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-number">01</div>
+                    <h3 class="project-title">Personal AI ChatBot</h3>   
+                    <p class="project-description">
+                        An ultra-low latency, context-aware chatbot backend built using FastAPI and the Groq API. The engine dynamically scrapers and parsed live portfolio data using Python's native standard libraries (urllib and html.parser) to deliver highly personalized, precise, and conversational proxy responses about a candidate's professional background.
+                    </p>
+                    <div class="project-tools">
+                        <span class="tool-tag">Python</span>
+                        <span class="tool-tag">FastAPI</span>
+                        <span class="tool-tag">Prompt Engineering</span>
+                        <span class="tool-tag">Groq Python SDK</span>
+                    </div>
+                    <a href="https://github.com/harsh08chandak/Customer_Behavior_Analysis" target="_blank" class="project-link">View Project →</a>
+                </div>
+                <div class="project-card">
+                    <div class="project-number">02</div>
+                    <h3 class="project-title">Resume Parser</h3>   
+                    <p class="project-description">
+                        An intelligent recruitment screening system that parses resumes (PDF/DOCX), extracts key skills, compares them dynamically against any target Job Description, and generates a structured fit score with an automated hiring verdict.
+                    </p>
+                    <div class="project-tools">
+                        <span class="tool-tag">Python</span>
+                        <span class="tool-tag">Prompt Engineering</span>
+                        <span class="tool-tag">LLM</span>
+                        <span class="tool-tag">Groq Python SDK</span>
+                    </div>
+                    <a href="https://github.com/harsh08chandak/Resume_Parser" target="_blank" class="project-link">View Project →</a>
+                </div>
+                <div class="project-card">
+                    <div class="project-number">03</div>
+                    <h3 class="project-title">Customer Behavior Analysis</h3>   
+                    <p class="project-description">
+                        End-to-end analysis of customer shopping behavior to identify patterns, preferences, and trends. Delivered actionable insights to support better decision-making and customer-focused strategies.
+                    </p>
+                    <div class="project-tools">
+                        <span class="tool-tag">Python</span>
+                        <span class="tool-tag">Pandas</span>
+                        <span class="tool-tag">SQL</span>
+                        <span class="tool-tag">Power BI</span>
+                    </div>
+                    <a href="https://github.com/harsh08chandak/Customer_Behavior_Analysis" target="_blank" class="project-link">View Project →</a>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-number">04</div>
+                    <h3 class="project-title">Hospital Management Analysis</h3>
+                    <p class="project-description">
+                       Analyzed hospital data to understand patient flow, length of stay, and billing patterns. Identified insights to support operational efficiency and better healthcare management decisions.
+                    </p>
+                    <div class="project-tools">
+                        <span class="tool-tag">Python</span>
+                        <span class="tool-tag">Pandas</span>
+                        <span class="tool-tag">Numpy</span>
+                        <span class="tool-tag">SQL</span>
+                    </div>
+                    <a href="https://github.com/harsh08chandak/Hospital_Managment_Analysis" target="_blank" class="project-link">View Project →</a>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-number">05</div>
+                    <h3 class="project-title">SQL Projects</S></h3>
+                    <p class="project-description">
+                       SQL projects including Dental Distributor and Inventory Management Systems. Designed relational databases to manage products, doctors, and sales data. Used joins, grouping, and aggregation to analyze monthly sales, stock levels, and overall business performance.
+                    </p>
+                    <div class="project-tools">
+                        <span class="tool-tag">MySQL</span>
+                        <span class="tool-tag">WorkBench</span>
+                    </div>
+                    <a href="https://github.com/harsh08chandak/SQL-Projects" target="_blank" class="project-link">View Project →</a>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-number">06</div>
+                    <h3 class="project-title">Machine Learning</h3>
+                    <p class="project-description">
+                        Implemented machine learning concepts to analyze datasets and extract meaningful insights. Focused on understanding patterns, relationships, and predictive behavior within the data
+                    </p>
+                    <div class="project-tools">
+                        <span class="tool-tag">Python</span>
+                        <span class="tool-tag">NumPy</span>
+                        <span class="tool-tag">Pandas</span>
+                    </div>
+                    <a href="https://github.com/harsh08chandak/ML-Practice" target="_blank" class="project-link">View Project →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="education-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">05</span>
+                <h2 class="section-title">Educations</h2>
+            </div>
+            <div class="education-grid">
+                <div class="education-card">
+                    <div class="education-icon">🎓</div>
+                    <h3 class="education-degree">Masters of Computer Applications</h3>
+                    <h4 class="education-institution">University Of Madras</h4>
+                    <p class="education-year">2025 - 2027</p>
+                    <p class="education-details">Focused on advanced computing, software development, and data-driven technologies.</p>
+                </div>
+
+                <div class="education-card">
+                    <div class="education-icon">🎓</div>
+                    <h3 class="education-degree">Bachelors of Computer Applications</h3>
+                    <h4 class="education-institution">Dwarka Doss Goverdhan Doss Vaishnav College</h4>
+                    <p class="education-year">2022 - 2025</p>
+                    <p class="education-details">Focused on hands-on exposure to programming, databases, and application development.</p>
+                </div>
+            </div> 
+            
+            <div class="section-header" style="margin-top: 50px;">
+                <span class="section-number">06</span>
+                <h2 class="section-title">Certifications</h2>
+            </div>
+
+                <div class="certification-cards">
+                    <div class="cert-card">
+                        <div class="cert-badge">✓</div>
+                        <h4 class="cert-title">Claude Architect</h4>
+                        <p class="cert-issuer">Anthropic • 2026</p>
+                        <a href="#" class="project-link" id="viewclcert">View→</a>   
+                    </div>
+
+                    <div class="cert-card">
+                        <div class="cert-badge">✓</div>
+                        <h4 class="cert-title">Build with Gemini</h4>
+                        <p class="cert-issuer">Google • 2026</p>
+                        <a href="#" class="project-link" id="viewbwgcert">View→</a>
+                    </div>
+                
+                    <div class="cert-card">
+                        <div class="cert-badge">✓</div>
+                        <h4 class="cert-title">API Deployment Practitioner</h4>
+                        <p class="cert-issuer">OpenAI • 2026</p>
+                        <a href="#" class="project-link" id="viewadcert">View→</a>
+                    </div>
+
+                    <div class="cert-card">
+                        <div class="cert-badge">✓</div>
+                        <h4 class="cert-title">Data Science</h4>
+                        <p class="cert-issuer">Greens Technologies • 2025</p>
+                        <a href="#" class="project-link" id="viewdscert">View→</a>
+                    </div>
+
+                    <div class="cert-card">
+                        <div class="cert-badge">✓</div>
+                        <h4 class="cert-title">Advanced Diploma In Computer Application</h4>
+                        <p class="cert-issuer">Udhayretech Systems • 2023</p>
+                        <a href="#" class="project-link" id="viewadcacert">View→</a>
+                    </div>
+
+                    <div class="cert-card">
+                        <div class="cert-badge">✓</div>
+                        <h4 class="cert-title">DevOps</h4>
+                        <p class="cert-issuer">CamBetch • 2024</p>
+                        <a href="#" class="project-link" id="viewdevcert">View→</a>
+                    </div>
+        
+                    <div class="cert-card">
+                        <div class="cert-badge">✓</div>
+                        <h4 class="cert-title">Ethical Hacking </h4>
+                        <p class="cert-issuer">AICL • 2023</p>
+                        <a href="#" class="project-link" id="viewehcert">View→</a></div>
+                </div>
+            
+        </div>
+    </section>
+
+    <!-- Chatbot UI matching reference layout -->
+<div id="chatbot-container">
+    <!-- Floating toggle button on the bottom-right -->
+    <button id="chat-toggle" class="chat-btn" aria-label="Open Chatbot">
+        <i class="fa-solid fa-robot"></i>
+        <span class="online-indicator"></span>
+    </button>
+
+    <!-- Chat window -->
+    <div id="chat-window" class="chat-window hidden">
+        <!-- Header -->
+        <div class="chat-header">
+            <div class="chat-header-title-box">
+                <div class="chat-header-icon">
+                    <i class="fa-solid fa-robot"></i>
+                </div>
+                <div>
+                    <div class="chat-title">Harsh's AI Assistant</div>
+                </div>
+            </div>
+            <div class="chat-header-actions">
+                <button id="expand-btn" class="chat-icon-btn" title="Expand / Shrink">
+                    <i class="fa-solid fa-up-right-and-down-left-from-center" id="expand-icon"></i>
+                </button>
+                <button id="close-btn" class="chat-icon-btn" title="Close">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Messages Area -->
+        <div id="chat-messages" class="chat-messages">
+            <div class="msg-row bot-row">
+                <div class="msg-bubble bot-bubble">
+                    <div class="msg-text">
+                        <p><strong>Harsh Chandak – Professional Overview</strong></p>
+                        <p>Hello! I am Harsh's AI representative. You can ask me about his technical skills, work experience at Cognizant, featured data analytics projects, or education.</p>
+                    </div>
+                    <span class="msg-time">Just now</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Input Area -->
+        <form id="chat-form" class="chat-input-wrapper">
+            <input 
+                type="text" 
+                id="user-input" 
+                class="chat-input-field" 
+                placeholder="Ask something about Harsh..." 
+                autocomplete="off"
+            />
+            <button type="submit" id="send-btn" class="chat-send-icon-btn" aria-label="Send message">
+                <i class="fa-solid fa-arrow-right"></i>
+            </button>
+        </form>
+    </div>
+</div>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">07</span>
+                <h2 class="section-title">Let's Connect</h2>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3 class="contact-heading">Get In Touch</h3>
+                    <p class="contact-text">
+                        I'm always open to discuss new projects, creative ideas, or opportunities 
+                        to be part of your visions. Let's turn data into insights together.
+                    </p>
+                    <div class="contact-links">
+                        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=harshchandak@gmail.com&su=Portfolio%20Inquiry&body=Hi%20Harsh,%0D%0AI%20visited%20your%20portfolio." target="_blank" class="contact-link">
+                        <span class="contact-icon"><i class="fa-solid fa-envelope"></i></span>
+                        <span>harshtchandak@gmail.com</span>
+                        </a>
+
+                        <a href="https://www.linkedin.com/in/harsh-chandak-20a834256/" target="_blank" class="contact-link">
+                            <span class="contact-icon"><i class="fa-brands fa-linkedin"></i></span>
+                            <span>Harsh Chandak</span>
+                        </a>
+                        <a href="https://github.com/harsh08chandak" target="_blank" class="contact-link">
+                            <span class="contact-icon"><i class="fa-brands fa-github"></i></span>
+                            <span>harsh08chandak</span>
+                        </a>
+                    </div>
+                </div>
+                    <!-- <div class="contact-form-wrapper">
+                    <form class="contact-form">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" placeholder="your.email@example.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" placeholder="Your message..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary">Send Message</button>
+                    </form>
+                </div>  -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-left">
+                    <p class="footer-name"><img src="Harsh Chandak.png" alt=""></p>
+                </div>
+
+                <div class="footersec">
+                    <a href="#home" class="nav-link">Home</a>
+                    <a href="#skills" class="nav-link">Skills</a>
+                    <a href="#projects" class="nav-link">Projects</a>
+                </div>
+                <!-- <div class="footer-right">
+                    <div class="footer-social">
+                        <a href="https://www.linkedin.com/in/harsh-chandak-20a834256/" target="_blank" class="social-link">LinkedIn</a>
+                        <a href="https://github.com/harsh08chandak" target="_blank" class="social-link">GitHub</a>
+                        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=harshchandak@gmail.com&su=Portfolio%20Inquiry&body=Hi%20Harsh,%0D%0AI%20visited%20your%20portfolio." target="_blank" class="social-link">Email</a>
+                        
+                    </div>
+                </div> -->
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Harsh Chandak. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
