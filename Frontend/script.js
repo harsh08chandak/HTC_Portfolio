@@ -305,7 +305,7 @@ const IS_LOCAL_DEVELOPMENT = [
 const API_BASE_URL = window.CHATBOT_API_URL || (
     IS_LOCAL_DEVELOPMENT
         ? "http://127.0.0.1:8000"
-        : "https://YOUR-RENDER-SERVICE.onrender.com"
+        : "https://htc-portfolio-backend.vercel.app/"
 );
 
 const API_URL = `${API_BASE_URL}/chat`;
